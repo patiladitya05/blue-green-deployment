@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = "adityadckr/techpulse"
+        IMAGE_NAME = "adityadckr/blue-green-deployment"
     }
 
     stages {
