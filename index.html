@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechPulse | Technology Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #111827;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            padding: 100px 8%;
+            text-align: center;
+            background: linear-gradient(120deg, #172554, #164e63);
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .services {
+            padding: 60px 8%;
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .version {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            color: #22c55e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechPulse</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#technology">Technology</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Explore The Future of Technology</h2>
+
+    <p>
+        Discover AI, Cloud Computing, DevOps
+        and the latest innovations.
+    </p>
+</section>
+
+<section class="services" id="technology">
+
+    <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>Explore AI, machine learning and automation.</p>
+    </div>
+
+    <div class="card">
+        <h3>Cloud Computing</h3>
+        <p>Learn AWS, Azure and modern cloud platforms.</p>
+    </div>
+
+    <div class="card">
+        <h3>DevOps</h3>
+        <p>Discover Docker, Jenkins and CI/CD pipelines.</p>
+    </div>
+
+    <div class="card">
+        <h3>Cyber Security</h3>
+        <p>Understand security and modern technologies.</p>
+    </div>
+
+</section>
+
+<div class="version">
+    Application Version: V1 - BLUE ENVIRONMENT
+</div>
+
+<footer id="about">
+    <p>TechPulse | Built with Docker and AWS</p>
+</footer>
+
+</body>
+</html>
