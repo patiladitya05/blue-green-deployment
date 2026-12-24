@@ -40,6 +40,7 @@
       justify-content: center;
       align-items: center;
       padding: 24px;
+      transition: background 0.3s ease;
     }
 
     .container {
@@ -205,15 +206,15 @@
     <div class="grid">
       <div class="stat-card">
         <div class="stat-label">Active Environment</div>
-        <div class="stat-value highlight">BLUE</div>
+        <div class="stat-value highlight" id="env-name">BLUE</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">Release Version</div>
-        <div class="stat-value">v1.0.0</div>
+        <div class="stat-value" id="env-version">v1.0.0</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">Container Port</div>
-        <div class="stat-value">5001</div>
+        <div class="stat-value" id="env-port">8081</div>
       </div>
       <div class="stat-card">
         <div class="stat-label">Downtime</div>
@@ -232,7 +233,7 @@
         <span class="arrow">&rarr;</span>
         <div class="step">Nginx (:80)</div>
         <span class="arrow">&rarr;</span>
-        <div class="step active">BLUE (:5001)</div>
+        <div class="step active" id="flow-target">BLUE (:8081)</div>
       </div>
     </div>
 
@@ -241,5 +242,23 @@
       <span>Rollback Ready: Inactive container preserved</span>
     </div>
   </div>
+
+  <script>
+    (function () {
+      const port = window.location.port;
+      const isGreen = port === "8082";
+
+      const env = isGreen ? "green" : "blue";
+      const label = isGreen ? "GREEN" : "BLUE";
+      const version = isGreen ? "v2.0.0" : "v1.0.0";
+      const displayPort = isGreen ? "8082" : "8081";
+
+      document.documentElement.setAttribute("data-env", env);
+      document.getElementById("env-name").textContent = label;
+      document.getElementById("env-version").textContent = version;
+      document.getElementById("env-port").textContent = displayPort;
+      document.getElementById("flow-target").textContent = `${label} (:${displayPort})`;
+    })();
+  </script>
 </body>
 </html>
